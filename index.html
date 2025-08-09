@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Clicker Game</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 
+50px; }
+    #clickBtn { font-size: 24px; padding: 20px 40px; }
+    #score { font-size: 30px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Click as fast as you can!</h1>
+  <button id="clickBtn">Click me!</button>
+  <p>Score: <span id="score">0</span></p>
+
+  <script>
+    let score = 0;
+    const scoreDisplay = document.getElementById('score');
+    const button = document.getElementById('clickBtn');
+
+    button.addEventListener('click', () => {
+      score++;
+      scoreDisplay.textContent = score;
+    });
+  </script>
+</body>
+</html>
